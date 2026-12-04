@@ -8,7 +8,6 @@ git practic
   <title>Petr Saakyan</title>
 </head>
 <body>
-<h1>PiotrPetrowski</h1><!--h1 ტეგი მთავარი სათაური პირველი დონის ფილმის დასახელების დასაყენად -->
 <br> <!--br ტეგი ხაზის გადატანისთვის -->
 <a href="www.youtube.com/@PiotrPetrowski" target="_blank">PiotrPetrowski
   <img src="https://yt3.googleusercontent.com/xcSzraUdJHrh7IQo8rrOu4gNGjg5jnmLAvDrtHxGavLrKKvg_n7sMXJMSwic42VhXQGrbZMIykw=s160-c-k-c0x00ffffff-no-rj" alt="PiotrPetrowski" width="100"><!--img ტეგი ფილმის სურათის დასაყენებლად src ატრიბუტი სურათის მისამართი, alt ატრიბუტი ალტერნატიული ტექსტი სურათის აღწერისთვის, width ატრიბუტი სურათის სიგანე-->
